@@ -50,3 +50,4 @@ If TLS is enabled for the Ingress, a Secret containing the certificate and key m
     tls.key: <base64 encoded key>
   type: kubernetes.io/tls
 
+kubectl create secret tls tls-secret --cert=path/to/tls.cert --key=path/to/tls.key
